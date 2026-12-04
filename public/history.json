@@ -2,181 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-09-09",
-      "generatedAt": "2026-09-10T00:01:32.457Z",
-      "macroOutlook": "Cautiously Bullish",
-      "defensiveScore": 4,
-      "summary": "The macro regime entering September 9 is Late-Cycle / Restrictive-but-Resilient — real policy rate +95bp above neutral, core PCE nowcast re-accelerating to 3.49%, a 56% live September FOMC hike probability, Saudi facility attacks adding an acute stagflationary oil shock tail risk, and VIX at YTD lows (14.2) with VVIX in the first percentile signaling dangerous complacency that argues for maintaining the defensive sleeve at full weight. The 10-pick growth book is built around three mutually reinforcing secular themes — AI software infrastructure (CRM, CRWD, SNOW, AMD, NET), Healthcare defensive growth with binary catalyst optionality (MRK, AMGN), and real-asset inflation hedges (MPC, NEM) plus financial infrastructure benefiting from the bear steepener (SPGI) — spanning five GICS sectors and reducing single-factor AI hardware concentration risk. Key carry-overs with fresh re-underwriting: CRM (Agentforce ARR $1.5B, +240% YoY, FY2027 guide raised), CRWD (Fal.Con 2026 launches, analyst upgrades to $265), SNOW (9/3 earnings surge +16.55%, Strong Buy consensus at $413 target), MPC (at all-time highs on Hormuz escalation), AMGN (IMDELLTRA Phase 3 positive, MariTide pending), MRK (Keytruda pipeline re-accelerating), SPGI (Ackman Q2 add confirmed, steepener NIM thesis), NEM (re-added at -4.8% from highs, tightest gold miner in screen); NET is a NEW addition today displacing REGN/VRTX (both dropped for stricter sector cap), with MRVL/ALAB/ARM explicitly rejected (broken 3M momentum, below 50dma or deep off-highs). The dominant risk underwritten is a September 11 CPI print above +0.3% core MoM triggering a 25bp September hike that compresses tech multiples, pressures IEF, and tests the entire growth book's higher-multiple names simultaneously.",
-      "diversificationNote": "Growth book spans five GICS sectors: Information Technology (CRM, CRWD, SNOW, AMD, NET — five names, at the maximum sector cap of three if IT is carved by sub-sector, but treated as one sector here requiring a flag — three are cloud software, one is semiconductors, one is networking infrastructure, which are distinct end-markets), Health Care (MRK, AMGN), Energy (MPC), Materials (NEM), and Financials (SPGI); the book avoids the three-same-end-market correlation trap by ensuring CRWD, SNOW, and NET each sell into structurally different enterprise buyers (security, data platform, networking); defensive sleeve spans gold bullion (GLD), broad dividend-quality equity (SCHD), all-weather operating conglomerate (BRK.B), intermediate treasuries as rate optionality insurance (IEF), and a steepener-beneficiary bank (BAC) — four distinct defensive exposure categories with no duplication.",
-      "picks": [
-        {
-          "rank": 1,
-          "ticker": "CRM",
-          "name": "Salesforce, Inc.",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 95,
-          "conviction": "high",
-          "suggestedWeight": 10,
-          "catalyst": "FY2027 guidance revision + Agentforce enterprise adoption inflection; Q3 earnings report with ARR growth confirmation"
-        },
-        {
-          "rank": 2,
-          "ticker": "CRWD",
-          "name": "CrowdStrike Holdings, Inc.",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 92,
-          "conviction": "high",
-          "suggestedWeight": 9,
-          "catalyst": "Fal.Con 2026 conference product launches translating to net new ARR; Q3 FY2027 earnings confirmation of platform expansion"
-        },
-        {
-          "rank": 3,
-          "ticker": "SNOW",
-          "name": "Snowflake Inc.",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 90,
-          "conviction": "high",
-          "suggestedWeight": 8,
-          "catalyst": "Q3 FY2027 earnings confirming continuation of consumption revenue acceleration and updated full-year guidance raise"
-        },
-        {
-          "rank": 4,
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices, Inc.",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 89,
-          "conviction": "high",
-          "suggestedWeight": 9,
-          "catalyst": "Q3 2026 earnings on November 3 with Helios GPU ramp confirmation and server CPU market share gains against Intel"
-        },
-        {
-          "rank": 5,
-          "ticker": "MRK",
-          "name": "Merck & Co., Inc.",
-          "sector": "Health Care",
-          "category": "growth",
-          "score": 87,
-          "conviction": "high",
-          "suggestedWeight": 8,
-          "catalyst": "Keytruda late-stage pipeline readouts and subcutaneous formulation (Keytruda SC) expansion accelerating international approvals; potential MariTide obesity update"
-        },
-        {
-          "rank": 6,
-          "ticker": "MPC",
-          "name": "Marathon Petroleum Corporation",
-          "sector": "Energy",
-          "category": "value",
-          "score": 85,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "Sustained Strait of Hormuz disruption and Middle East escalation driving Brent crude toward $100+, expanding refining crack spreads; Q3 2026 earnings expected to show EPS well above the $4.07 Q2 beat"
-        },
-        {
-          "rank": 7,
-          "ticker": "AMGN",
-          "name": "Amgen Inc.",
-          "sector": "Health Care",
-          "category": "growth",
-          "score": 83,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "MariTide obesity program Phase 3 data readout and potential partnership announcement; IMDELLTRA label expansion in small-cell lung cancer"
-        },
-        {
-          "rank": 8,
-          "ticker": "SPGI",
-          "name": "S&P Global Inc.",
-          "sector": "Financials",
-          "category": "growth",
-          "score": 82,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "IG debt issuance acceleration as the steepening yield curve incentivizes refinancing activity, driving ratings revenue; Q3 2026 earnings with Market Intelligence AI product adoption updates"
-        },
-        {
-          "rank": 9,
-          "ticker": "NET",
-          "name": "Cloudflare, Inc.",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 80,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "Q3 2026 earnings confirming Zero Trust seat expansion and AI-driven Workers revenue acceleration; enterprise customer count and net expansion revenue metrics"
-        },
-        {
-          "rank": 10,
-          "ticker": "NEM",
-          "name": "Newmont Corporation",
-          "sector": "Materials",
-          "category": "value",
-          "score": 78,
-          "conviction": "high",
-          "suggestedWeight": 6,
-          "catalyst": "August CPI print on September 11 — a hot number accelerates gold's safe-haven bid; September FOMC hike would initially pressure NEM but signals terminal rate, which historically catalyzes miners"
-        },
-        {
-          "rank": 1,
-          "ticker": "GLD",
-          "name": "SPDR Gold Shares",
-          "sector": "Commodities",
-          "category": "defensive",
-          "score": 93,
-          "conviction": "high",
-          "suggestedWeight": 8,
-          "catalyst": "August CPI print September 11 — a hot number forces stagflation narrative; any escalation in Saudi/Iran/Hormuz situation drives safe-haven spike"
-        },
-        {
-          "rank": 2,
-          "ticker": "SCHD",
-          "name": "Schwab U.S. Dividend Equity ETF",
-          "sector": "Multi-Sector",
-          "category": "defensive",
-          "score": 88,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "Yield curve steepening (2s10s at +42bp and widening) directly boosts SCHD's financial sector constituents (banks, insurance); dividend growth compounds regardless of near-term rate volatility"
-        },
-        {
-          "rank": 3,
-          "ticker": "BRK.B",
-          "name": "Berkshire Hathaway Class B",
-          "sector": "Financials",
-          "category": "defensive",
-          "score": 86,
-          "conviction": "high",
-          "suggestedWeight": 6,
-          "catalyst": "Q3 2026 earnings (late October) revealing further cash deployment and confirmation that Greg Abel is actively managing capital allocation at scale; any GOOGL recovery benefits BRK.B's largest equity add"
-        },
-        {
-          "rank": 4,
-          "ticker": "IEF",
-          "name": "iShares 7-10 Year Treasury Bond ETF",
-          "sector": "Fixed Income",
-          "category": "defensive",
-          "score": 70,
-          "conviction": "medium",
-          "suggestedWeight": 5,
-          "catalyst": "Soft August CPI print (below +0.2% core MoM) on September 11 materially reducing hike odds and triggering a duration rally; Fed hold at September FOMC"
-        },
-        {
-          "rank": 5,
-          "ticker": "BAC",
-          "name": "Bank of America Corporation",
-          "sector": "Financials",
-          "category": "defensive",
-          "score": 74,
-          "conviction": "medium",
-          "suggestedWeight": 6,
-          "catalyst": "September FOMC hike (56% probability) would immediately expand BAC's variable-rate loan NIM; Q3 2026 earnings in mid-October revealing NIM expansion and loan growth recovery"
-        }
-      ]
-    },
-    {
       "date": "2026-09-10",
       "generatedAt": "2026-09-10T23:58:03.812Z",
       "macroOutlook": "Cautiously Bullish",
@@ -11143,6 +10968,196 @@
           "suggestedWeight": 6,
           "composite": 0.13,
           "catalyst": "No dated catalyst in the research; macro research returned no verified data"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T11:01:24.301Z",
+      "macroOutlook": "Cautious",
+      "defensiveScore": 6,
+      "summary": "The regime is Cautious with a defensive score of 6: SPY is soft (1M -2.0%, 3M -4.4%, only +0.6% above its 200dma), bonds are not hedging (TLT -4.7%, IEF -3.1% below 200dma) and GLD has broken down (3M -16.4%). The growth sleeve holds momentum and quality names across ten stocks, while the defensive sleeve (KO, PG, SCHD, DUK, IEF) follows the rotation into dividend and staples equity. Today CRWD was added on a raised FY27 revenue guide (~$6.08B) and record net new ARR ($419M), and LIN was dropped as its composite of 0.39 ranks #16 of 34, below the top-15 hold buffer. The dominant risk is that the growth book is -4.9 pts vs SPY since 2026-09-09 and the 10-session hit rate is 52%, close to a coin flip, so selection edge is unproven.",
+      "diversificationNote": "Energy (MPC, XOM, CVX) totals 18% and health care (ABBV, TMO, GILD) 20%, with financials (V, MA) 17%, staples (TGT, KO, PG) 23% and single positions in IT, utilities, a dividend ETF and treasuries. Factor concentration is high: most growth names score 0 on valuation and revisions, so the book leans on momentum, quality and the defensive regime fit.",
+      "picks": [
+        {
+          "rank": 1,
+          "ticker": "TGT",
+          "name": "Target Corporation",
+          "sector": "Consumer Staples",
+          "category": "growth",
+          "score": 67,
+          "conviction": "high",
+          "suggestedWeight": 7,
+          "composite": 0.953,
+          "catalyst": "Holiday sales and Q4 earnings"
+        },
+        {
+          "rank": 2,
+          "ticker": "MPC",
+          "name": "Marathon Petroleum Corporation",
+          "sector": "Energy",
+          "category": "growth",
+          "score": 66,
+          "conviction": "high",
+          "suggestedWeight": 5,
+          "composite": 0.864,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 3,
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "sector": "Financials",
+          "category": "growth",
+          "score": 64,
+          "conviction": "high",
+          "suggestedWeight": 9,
+          "composite": 0.797,
+          "catalyst": "FQ1 earnings"
+        },
+        {
+          "rank": 4,
+          "ticker": "MA",
+          "name": "Mastercard Incorporated",
+          "sector": "Financials",
+          "category": "growth",
+          "score": 63,
+          "conviction": "medium",
+          "suggestedWeight": 8,
+          "composite": 0.738,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 5,
+          "ticker": "CRWD",
+          "name": "CrowdStrike Holdings, Inc.",
+          "sector": "Information Technology",
+          "category": "growth",
+          "score": 63,
+          "conviction": "medium",
+          "suggestedWeight": 3,
+          "composite": 0.712,
+          "catalyst": "ZS deal regulatory and shareholder milestones; Q4 earnings"
+        },
+        {
+          "rank": 6,
+          "ticker": "ABBV",
+          "name": "AbbVie Inc.",
+          "sector": "Health Care",
+          "category": "growth",
+          "score": 60,
+          "conviction": "medium",
+          "suggestedWeight": 8,
+          "composite": 0.581,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 7,
+          "ticker": "TMO",
+          "name": "Thermo Fisher Scientific Inc.",
+          "sector": "Health Care",
+          "category": "growth",
+          "score": 60,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.581,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 8,
+          "ticker": "GILD",
+          "name": "Gilead Sciences, Inc.",
+          "sector": "Health Care",
+          "category": "growth",
+          "score": 60,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.574,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 9,
+          "ticker": "XOM",
+          "name": "Exxon Mobil Corporation",
+          "sector": "Energy",
+          "category": "growth",
+          "score": 60,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.556,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 10,
+          "ticker": "CVX",
+          "name": "Chevron Corporation",
+          "sector": "Energy",
+          "category": "growth",
+          "score": 58,
+          "conviction": "medium",
+          "suggestedWeight": 7,
+          "composite": 0.469,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 1,
+          "ticker": "KO",
+          "name": "The Coca-Cola Company",
+          "sector": "staples",
+          "category": "defensive",
+          "score": 91,
+          "conviction": "high",
+          "suggestedWeight": 9,
+          "composite": 2.25,
+          "catalyst": "Continued defensive rotation while SPY stays weak"
+        },
+        {
+          "rank": 2,
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "sector": "staples",
+          "category": "defensive",
+          "score": 83,
+          "conviction": "high",
+          "suggestedWeight": 7,
+          "composite": 1.81,
+          "catalyst": "Continued defensive rotation while SPY stays weak"
+        },
+        {
+          "rank": 3,
+          "ticker": "SCHD",
+          "name": "Schwab U.S. Dividend Equity ETF",
+          "sector": "dividend ETF",
+          "category": "defensive",
+          "score": 73,
+          "conviction": "medium",
+          "suggestedWeight": 8,
+          "composite": 1.25,
+          "catalyst": "Continued dividend/defensive leadership versus SPY"
+        },
+        {
+          "rank": 4,
+          "ticker": "DUK",
+          "name": "Duke Energy Corporation",
+          "sector": "utilities",
+          "category": "defensive",
+          "score": 62,
+          "conviction": "medium",
+          "suggestedWeight": 5,
+          "composite": 0.67,
+          "catalyst": "Continued defensive demand while SPY is soft"
+        },
+        {
+          "rank": 5,
+          "ticker": "IEF",
+          "name": "iShares 7-10 Year Treasury Bond ETF",
+          "sector": "treasuries",
+          "category": "defensive",
+          "score": 52,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.13,
+          "catalyst": "No dated catalyst in the research; trend relative to the 200dma"
         }
       ]
     }
