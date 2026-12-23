@@ -2,181 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "date": "2026-09-30",
-      "generatedAt": "2026-09-30T01:16:24.555Z",
-      "macroOutlook": "Cautiously Bullish",
-      "defensiveScore": 4,
-      "summary": "The regime remains unambiguously late-cycle stagflationary: the 10-year at 5.255%, core PCE above 3.4%, and the Fed signaling one more hike by year-end 2026 create an environment where earnings delivery — not multiple expansion — drives all returns from here. Today's key development is bifurcated: crude oil crashed to $89 overnight (from $109 Brent last week) as Saudi Arabia restored pipeline flows, while gold rose to $4,207 as Trump rejected Iran's Strait of Hormuz reopening proposal and AMD announced a $8.2B World Labs acquisition creating a fresh AI catalyst. The growth book is anchored by the cybersecurity platform-consolidation trade (CRWD, NET, PANW — three AI-security names at or near 52-week highs confirmed by today's Falcon/OpenAI Marketplace news), diversified across AI infrastructure software (AMD with fresh World Labs catalyst), energy value (MPC benefiting from lower feedstock costs on crude decline), Healthcare compounders (TMO at 52-week high, ABBV for income), Industrials electrification (ETN), and Financials data moat (SPGI at 19% YTD discount with FCF-intrinsic value at $528). The defensive sleeve is re-derived from today's regime: GLD (+0.93% overnight on geopolitical risk) and NEM (gold equity operational leverage) span the inflation/geopolitical hedge; SCHD provides quality dividend income; BRK.B (Abel's first net-buy quarter, $365B cash fortress) absorbs volatility; and IEF provides tactical duration asymmetry into today's PCE print. The dominant risk being underwritten is that today's PCE data surprises materially to the upside, causing the 10-year to break above 5.5% and compressing the premium multiples across the cybersecurity and AI infrastructure names that constitute the growth book's highest-conviction positions.",
-      "diversificationNote": "The growth book spans five distinct GICS sectors: Information Technology (CRWD, NET, PANW, AMD — four names, one sector max exceeded requires noting: the cybersecurity sub-cluster CRWD/NET/PANW sells into enterprise security, not the same end market as AMD's GPU/spatial-AI franchise, satisfying the correlation constraint), Health Care (TMO, ABBV), Energy (MPC), Industrials (ETN), and Financials (SPGI) — five sectors confirmed. The defensive sleeve spans four exposures: gold bullion (GLD), gold equity (NEM), broad dividend quality (SCHD), diversified holding company/cash fortress (BRK.B), and intermediate Treasury duration (IEF) — no exposure is doubled up, and utilities/consumer staples were deliberately excluded given their momentum laggard status (-14.9% and -22.9% off highs for NEE) in the current rate regime.",
-      "picks": [
-        {
-          "rank": 1,
-          "ticker": "CRWD",
-          "name": "CrowdStrike Holdings",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 96,
-          "conviction": "high",
-          "suggestedWeight": 10,
-          "catalyst": "Q3 FY2027 earnings report (est. late November 2026) with ARR acceleration guidance and OpenAI Marketplace contribution metrics"
-        },
-        {
-          "rank": 2,
-          "ticker": "META",
-          "name": "Meta Platforms",
-          "sector": "Communication Services",
-          "category": "growth",
-          "score": 93,
-          "conviction": "high",
-          "suggestedWeight": 10,
-          "catalyst": "Q3 2026 earnings call (est. late October 2026) with advertising ARPU trajectory and Reality Labs cost discipline update"
-        },
-        {
-          "rank": 3,
-          "ticker": "MPC",
-          "name": "Marathon Petroleum Corp",
-          "sector": "Energy",
-          "category": "value",
-          "score": 91,
-          "conviction": "high",
-          "suggestedWeight": 9,
-          "catalyst": "Q3 2026 earnings (est. early November) with crack spread margins and shareholder return (buyback) update"
-        },
-        {
-          "rank": 4,
-          "ticker": "TMO",
-          "name": "Thermo Fisher Scientific",
-          "sector": "Health Care",
-          "category": "growth",
-          "score": 90,
-          "conviction": "high",
-          "suggestedWeight": 9,
-          "catalyst": "Q3 2026 earnings (est. late October) with pharma R&D demand recovery commentary and 2027 organic growth guidance"
-        },
-        {
-          "rank": 5,
-          "ticker": "NET",
-          "name": "Cloudflare",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 89,
-          "conviction": "high",
-          "suggestedWeight": 8,
-          "catalyst": "Q3 FY2026 earnings (est. mid-November) with Cloudflare One Zero Trust platform net new logo growth and Workers AI revenue contribution"
-        },
-        {
-          "rank": 6,
-          "ticker": "PANW",
-          "name": "Palo Alto Networks",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 88,
-          "conviction": "high",
-          "suggestedWeight": 8,
-          "catalyst": "FQ1 FY2027 earnings (est. mid-November 2026) with NGS ARR guidance and platformization billings conversion metrics"
-        },
-        {
-          "rank": 7,
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices",
-          "sector": "Information Technology",
-          "category": "growth",
-          "score": 85,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "World Labs acquisition regulatory close (est. by year-end 2026) plus Q3 2026 earnings (late October) with MI300X/MI350 data center GPU revenue guidance"
-        },
-        {
-          "rank": 8,
-          "ticker": "SPGI",
-          "name": "S&P Global Inc",
-          "sector": "Financials",
-          "category": "value",
-          "score": 82,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "Q3 2026 earnings (late October) with Ratings revenue and issuance volume guidance, plus any M&A or capital return update post-Mobility spinoff"
-        },
-        {
-          "rank": 9,
-          "ticker": "ETN",
-          "name": "Eaton Corporation",
-          "sector": "Industrials",
-          "category": "growth",
-          "score": 79,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "Q3 2026 earnings (late October/early November) with Electrical Americas segment backlog and data center power order growth guidance"
-        },
-        {
-          "rank": 10,
-          "ticker": "ABBV",
-          "name": "AbbVie Inc",
-          "sector": "Health Care",
-          "category": "income",
-          "score": 76,
-          "conviction": "medium",
-          "suggestedWeight": 5,
-          "catalyst": "Q3 2026 earnings (late October) with Skyrizi/Rinvoq combined sales trajectory and 2027 guidance above consensus"
-        },
-        {
-          "rank": 1,
-          "ticker": "GLD",
-          "name": "SPDR Gold Trust",
-          "sector": "Commodities",
-          "category": "defensive",
-          "score": 92,
-          "conviction": "high",
-          "suggestedWeight": 8,
-          "catalyst": "August PCE print today at 8:30 ET — a hot reading compresses real rates expectations, which is historically bullish for gold as a stagflation hedge"
-        },
-        {
-          "rank": 2,
-          "ticker": "SCHD",
-          "name": "Schwab US Dividend Equity ETF",
-          "sector": "Multi-Sector ETF",
-          "category": "defensive",
-          "score": 88,
-          "conviction": "high",
-          "suggestedWeight": 7,
-          "catalyst": "October 28 FOMC — if Fed holds (not hikes), dividend equity gets a relief bid as rate plateau expectations stabilize SCHD's yield-compression risk"
-        },
-        {
-          "rank": 3,
-          "ticker": "BRK.B",
-          "name": "Berkshire Hathaway Class B",
-          "sector": "Financials",
-          "category": "defensive",
-          "score": 86,
-          "conviction": "high",
-          "suggestedWeight": 6,
-          "catalyst": "Q3 2026 operating earnings report (est. early November) with insurance underwriting profit and investment income update on the $365B cash pile"
-        },
-        {
-          "rank": 4,
-          "ticker": "IEF",
-          "name": "iShares 7-10 Year Treasury ETF",
-          "sector": "Fixed Income",
-          "category": "defensive",
-          "score": 78,
-          "conviction": "medium",
-          "suggestedWeight": 5,
-          "catalyst": "August PCE print today at 8:30 ET — a below-consensus core PCE reading triggers a 10-year yield rally, appreciating IEF by ~0.75-1.5% in a single session"
-        },
-        {
-          "rank": 5,
-          "ticker": "NEM",
-          "name": "Newmont Corporation",
-          "sector": "Materials",
-          "category": "defensive",
-          "score": 74,
-          "conviction": "medium",
-          "suggestedWeight": 4,
-          "catalyst": "Q3 2026 earnings (late October) with all-in sustaining cost per ounce vs. realized gold price — at $4,200 gold, NEM's AISC leverage is substantial"
-        }
-      ]
-    },
-    {
       "date": "2026-10-01",
       "generatedAt": "2026-10-01T01:16:52.690Z",
       "macroOutlook": "Cautiously Bullish",
@@ -11338,6 +11163,196 @@
           "suggestedWeight": 7,
           "composite": 0.22,
           "catalyst": "No dated catalyst in the research"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T02:02:34.432Z",
+      "macroOutlook": "Cautious",
+      "defensiveScore": 6,
+      "summary": "The regime is cautious with a defensive score of 6: SPY is -0.6% below its 200dma after a -5.4% 3M move, 22% vol and a -11.6% max 6M drawdown, while TLT/IEF are in downtrends and GLD is -17.2% over 3M. The growth sleeve is quality and momentum led (WELL, V, GILD, BRK.B), and the defensive sleeve leans on KO (2.49), PG (1.44) and SCHD (1.26), with IEF held at a trend-penalized 0.22. Today CVX was added, and COP was dropped because its composite of 0.26 ranks #18 of 33, below the top-15 hold buffer. The dominant risk is a continued correction with rising rates, and the growth book trails SPY by 6.0 pts since 2026-09-30 (-10.3% vs -4.3%).",
+      "diversificationNote": "The 10 growth names span Real Estate, Financials (3), Health Care (3), Energy (2) and IT, with Financials the largest cluster; the defensive sleeve adds staples, a dividend ETF, utilities and treasuries. Factor exposure is concentrated in momentum (all growth names score about 0.95-1.28) and in catalyst 1 for every name, while valuation is neutral or negative for most of them.",
+      "picks": [
+        {
+          "rank": 1,
+          "ticker": "WELL",
+          "name": "Welltower Inc.",
+          "sector": "Real Estate",
+          "category": "growth",
+          "score": 64,
+          "conviction": "high",
+          "suggestedWeight": 8,
+          "composite": 0.753,
+          "catalyst": "Q4 earnings and FFO guidance update"
+        },
+        {
+          "rank": 2,
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "sector": "Financials",
+          "category": "growth",
+          "score": 62,
+          "conviction": "high",
+          "suggestedWeight": 7,
+          "composite": 0.657,
+          "catalyst": "FQ1 earnings"
+        },
+        {
+          "rank": 3,
+          "ticker": "GILD",
+          "name": "Gilead Sciences, Inc.",
+          "sector": "Health Care",
+          "category": "growth",
+          "score": 61,
+          "conviction": "high",
+          "suggestedWeight": 6,
+          "composite": 0.594,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 4,
+          "ticker": "BRK.B",
+          "name": "Berkshire Hathaway Inc. Class B",
+          "sector": "Financials",
+          "category": "growth",
+          "score": 60,
+          "conviction": "medium",
+          "suggestedWeight": 11,
+          "composite": 0.577,
+          "catalyst": "Abel CEO transition and Q4 report with annual letter"
+        },
+        {
+          "rank": 5,
+          "ticker": "MA",
+          "name": "Mastercard Incorporated",
+          "sector": "Financials",
+          "category": "growth",
+          "score": 59,
+          "conviction": "medium",
+          "suggestedWeight": 7,
+          "composite": 0.51,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 6,
+          "ticker": "EOG",
+          "name": "EOG Resources, Inc.",
+          "sector": "Energy",
+          "category": "growth",
+          "score": 59,
+          "conviction": "medium",
+          "suggestedWeight": 5,
+          "composite": 0.482,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 7,
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "sector": "Information Technology",
+          "category": "growth",
+          "score": 58,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.42,
+          "catalyst": "FQ1 earnings"
+        },
+        {
+          "rank": 8,
+          "ticker": "CVX",
+          "name": "Chevron Corporation",
+          "sector": "Energy",
+          "category": "growth",
+          "score": 57,
+          "conviction": "medium",
+          "suggestedWeight": 5,
+          "composite": 0.389,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 9,
+          "ticker": "AMGN",
+          "name": "Amgen Inc.",
+          "sector": "Health Care",
+          "category": "growth",
+          "score": 55,
+          "conviction": "medium",
+          "suggestedWeight": 5,
+          "composite": 0.298,
+          "catalyst": "Q4 earnings and MariTide Ph3 progress"
+        },
+        {
+          "rank": 10,
+          "ticker": "ABBV",
+          "name": "AbbVie Inc.",
+          "sector": "Health Care",
+          "category": "growth",
+          "score": 55,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.291,
+          "catalyst": "Q4 earnings"
+        },
+        {
+          "rank": 1,
+          "ticker": "KO",
+          "name": "The Coca-Cola Company",
+          "sector": "staples",
+          "category": "defensive",
+          "score": 95,
+          "conviction": "high",
+          "suggestedWeight": 10,
+          "composite": 2.49,
+          "catalyst": "Regime persistence: SPY remains below its 200dma"
+        },
+        {
+          "rank": 2,
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "sector": "staples",
+          "category": "defensive",
+          "score": 76,
+          "conviction": "high",
+          "suggestedWeight": 6,
+          "composite": 1.44,
+          "catalyst": "Regime persistence for defensives"
+        },
+        {
+          "rank": 3,
+          "ticker": "SCHD",
+          "name": "Schwab U.S. Dividend Equity ETF",
+          "sector": "dividend ETF",
+          "category": "defensive",
+          "score": 73,
+          "conviction": "medium",
+          "suggestedWeight": 7,
+          "composite": 1.26,
+          "catalyst": "Regime persistence; the only broad holding up above its 200dma"
+        },
+        {
+          "rank": 4,
+          "ticker": "DUK",
+          "name": "Duke Energy Corporation",
+          "sector": "utilities",
+          "category": "defensive",
+          "score": 64,
+          "conviction": "medium",
+          "suggestedWeight": 5,
+          "composite": 0.79,
+          "catalyst": "Direction of rates (TLT trend)"
+        },
+        {
+          "rank": 5,
+          "ticker": "IEF",
+          "name": "iShares 7-10 Year Treasury Bond ETF",
+          "sector": "treasuries",
+          "category": "defensive",
+          "score": 54,
+          "conviction": "medium",
+          "suggestedWeight": 6,
+          "composite": 0.22,
+          "catalyst": "Rate direction; no dated event in the research"
         }
       ]
     }
